@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0",
   "changelog": "• Первая публичная сборка SzHelper\n• Добавлена система автообновления\n• Добавлен запуск свёрнутым в трей и защита от дублей",
   "zip_url": "https://github.com/nexsogod/SzHelper-Updates/releases/latest/download/SzHelper_update.zip"
 }
